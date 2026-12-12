@@ -2,7 +2,7 @@
 
 # Hey, I'm Malsha 👋
 
-**Software Engineering Student · Systems Programmer · Based in Naples, Italy 🇮🇹🇱🇰**
+**Software Engineer · Systems Programmer · Based in Naples, Italy 🇮🇹🇱🇰**
 
 [![LinkedIn](https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge)](https://www.linkedin.com/in/praboth-malsha-fernando-4b8563224/)
 [![Instagram](https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge)](https://www.instagram.com/malsha_praboth)
@@ -14,7 +14,7 @@
 
 ### 👨‍💻 About Me
 
-I'm a software engineering student with a focus on **low-level systems and C programming**, trained through the rigorous peer-learning curriculum at **42 School**.
+I'm a software engineer with a focus on **low-level systems and C programming**, trained through the rigorous peer-learning curriculum at **42 School**.
 
 I care about understanding how things actually work, not just making them run. That means writing shells from scratch, implementing sorting algorithms without shortcuts, and managing memory manually rather than letting a GC do it for me.
 
